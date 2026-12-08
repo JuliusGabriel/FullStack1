@@ -13,3 +13,6 @@ imagem da tela de login
 
 <img width="382" height="382" alt="image" src="https://github.com/user-attachments/assets/1869374d-8ccc-4b83-99ab-3716af9e8794" />
 
+imagem do get funcionando
+
+<img width="404" height="434" alt="Captura de tela 2026-12-08 153245" src="https://github.com/user-attachments/assets/138ddceb-d79f-415e-9037-9a2b47323ac9" />
